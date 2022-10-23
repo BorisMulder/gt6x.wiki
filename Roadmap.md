@@ -6,9 +6,14 @@ Roadmap for GT6X.
     1. Advanced recipes, easy and hard mode [Boris]
     2. Default oregen changes, Chalcocite ore addition with PGM byproducts
 2. Combustion engine overhaul
-    1. "Filter" machine part, change Sifter/Sifting table, filter covers/blocks recipes and maybe some other recipes that make sense to use it
-    2. Change diesel engines to require Platinum catalytic converter (small stainless pipe + platinum filter), gas turbine to require Rhodium CC
-    3. add Startup time to diesel engine just like steam turbine/engine so it starts at 25% efficiency and increase gradually until it hits 100%. Add textures on side of diesel engine with green/yellow/orange/red square to indicate how hot it is
+    1. add "Filter" machine part (item) extending platinum,zinc,wrought iron, Rhodium, etc. 
+    2. change Sifter/Sifting table(wrought iron filter), filter covers/blocks recipes(zinc filter) and maybe some other recipes that make sense to use it
+    3. add catalytic converters 
+         a. Platinum catalytic converter (small stainless pipe + platinum filter)
+         b. Rhodium catalytic converter (small stainless pipe + Rhodium filter)
+    4. Change diesel engines to require Platinum catalytic converter and gas turbine to require Rhodium CC
+    5. add Startup time to diesel engine just like steam turbine/engine so it starts at 25% efficiency and increase gradually until it hits 100%. Add 
+       textures on side of diesel engine with green/yellow/orange/red square to indicate how hot it is
     4. Improve maximum GU/t of Diesel fuel in Diesel engine
     5. Add Petrol Engine which functions like diesel engine but without startup inefficency but can only burn Petrol or Ethanol
     6. disable all other liquid fuels in Diesel Engine or Turbine, and add those (except Petrol/Ethanol/Diesel) and add them to the large Gas Turbine
