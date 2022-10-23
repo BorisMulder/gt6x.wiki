@@ -30,7 +30,7 @@ Roadmap for GT6X.
     1. use epoxy to make gold/platinum circuit boards instead of plastic
     2. advanced components for t4 and up circuits using currently useless elements such as Ga, In, P, N, Se, REE, rebalance recipes so higher tier circuits are "cheaper" and use less base materials such as Si, Cu, plastics but have more steps and require more (small amounts) of rare trace elements
     3. electroplating using Ruthenium to produce platinum circuit boards
-    4. photolithography machine to produce t6 circuits. Maybe some cleanroom stuff but n
+    4. photolithography machine to produce t6 circuits. Maybe some cleanroom stuff but make it cool, not too tedious/expensive
     5. make the crystal processor recipes more complex using all these steps (and maybe some extra)
 7. Blast Furnace & EAF
     1. add blast furnace multiblock, recipe for pig iron
