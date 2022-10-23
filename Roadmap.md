@@ -3,7 +3,7 @@ Roadmap for GT6X.
 [Name] means that someone with that name is currently working on it.
 
 1. Platinum Group Metals processing
-  1.1 Advanced recipes, easy and hard mode [Boris]
+  1.1. Advanced recipes, easy and hard mode [Boris]
   1.2 Default oregen changes, Chalcocite ore addition
 2. Combustion engine overhaul
   2.1 "Filter" machine part, change Sifter/Sifting table, filter covers/blocks recipes and maybe some other recipes that make sense to use it
@@ -36,3 +36,4 @@ Roadmap for GT6X.
   7.1 add blast furnace multiblock, recipe for pig iron
   7.2 sponge iron for wrought iron, pig iron to steel/alloys
   7.3 electric arc furnace multiblock
+  7.4 direct reduced iron
