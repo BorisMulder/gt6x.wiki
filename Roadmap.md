@@ -4,7 +4,7 @@ Roadmap for GT6X.
 
 1. Platinum Group Metals processing
     1. Advanced recipes, easy and hard mode [Boris]
-    2. Default oregen changes, Chalcocite ore addition
+    2. Default oregen changes, Chalcocite ore addition with PGM byproducts
 2. Combustion engine overhaul
     1. "Filter" machine part, change Sifter/Sifting table, filter covers/blocks recipes and maybe some other recipes that make sense to use it
     2. Change diesel engines to require Platinum catalytic converter (small stainless pipe + platinum filter), gas turbine to require Rhodium CC
