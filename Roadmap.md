@@ -38,3 +38,7 @@ Roadmap for GT6X.
     2. sponge iron for wrought iron, pig iron to steel/alloys
     3. electric arc furnace multiblock
     4. direct reduced iron
+8. Seismic exploration
+    1. primitive geophone that prints traces on paper, requires a seismic source such as dynamite (decent output) or a prospecting hammer (bad output)
+    2. electronic node which is placed on the ground and from which the data can be downloaded and shown on a screen/GUI
+    3. electric vibe block to save dynamite/hammers
