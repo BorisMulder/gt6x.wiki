@@ -17,9 +17,12 @@ Roadmap for GT6X.
     4. Improve maximum GU/t of Diesel fuel in Diesel engine
     5. Add Petrol Engine which functions like diesel engine but without startup inefficency but can only burn Petrol or Ethanol
     6. disable all other liquid fuels in Diesel Engine or Turbine, and add those (except Petrol/Ethanol/Diesel) and add them to the large Gas Turbine
-3. Heat Reactor
-    1. single block machine tiered like Distillery which has similar I/O to mixer but requires only HU
+3. Changes to some simple machines
+    1. Heat Reactor: single block machine tiered like Distillery which has similar I/O slots to mixer but requires only HU. Slots:
+        - HU from the bottom, fluids out from the top, items in on left, out on right, fluids in on back (same as Roasting Oven)
     2. move some recipes that make sense from the PGM chain and others from the mixer to the Heat Reactor
+    3. Mixer (vertical): just a mixer that has a rearrangement of sides to ease some processing chain setups:
+        - RU from the back, items in from the left, items out from the right, fluids in from the top, out from the bottom
 4. Synfuels and mixtures
     1. add E85 fuel (15% petrol, 85% ethanol) which is the most efficient fuel in a Petrol Engine
     2. steam cracker: Methane/Natural Gas/Coal Dust + steam -> Syngas, mixing CO & H2 -> Syngas (both run in gas turbine). Distillery: syngas to H2 + CO
